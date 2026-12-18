@@ -1,16 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Veera Travels — Flights, Hotels &amp; Bus Tickets Booking Deals</title>
-    <meta name="description" content="Compare and book cheap Flights, Hotels, and Bus Tickets across Tamil Nadu, India, and worldwide with Veera Ads &amp; Promotions.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+Tamil:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', 'Noto Sans Tamil', sans-serif; }
-    </style>
-    <!-- Travelpayouts Drive Affiliate Script -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veera Travels — Flights, Hotels &amp; Bus Tickets Booking Deals</title>
+  <meta name="description" content="Compare and book cheap Flights, Hotels, and Bus Tickets across Tamil Nadu, India, and worldwide with Veera Ads &amp; Promotions." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --obsidian: #090A0F;
+      --cobalt: #2563EB;
+      --lime: #C4F82A;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: #090A0F;
+      color: #F8FAFC;
+    }
+    .font-display { font-family: 'Anton', system-ui, sans-serif; letter-spacing: 0.02em; }
+    .bg-hero-glow {
+      background:
+        radial-gradient(ellipse 60% 55% at 75% 42%, rgba(37, 99, 235, 0.28), transparent 65%),
+        radial-gradient(ellipse 45% 40% at 15% 15%, rgba(37, 99, 235, 0.16), transparent 60%),
+        #090A0F;
+    }
+    .glass-card {
+      background: linear-gradient(145deg, rgba(19, 23, 36, 0.88), rgba(11, 13, 21, 0.94));
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      backdrop-filter: blur(12px);
+    }
+    .glass-card:hover {
+      border-color: rgba(196, 248, 42, 0.45);
+      box-shadow: 0 12px 34px rgba(37, 99, 235, 0.16);
+    }
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerMove 22s linear infinite;
+    }
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .lime-badge {
+      background: #C4F82A;
+      color: #090A0F;
+    }
+  </style>
+  <!-- Travelpayouts Drive Affiliate Script -->
     <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
       (function () {
           var script = document.createElement("script");
@@ -21,31 +62,36 @@
       })();
     </script>
 </head>
-<body class="bg-slate-50 text-slate-900 antialiased min-h-screen flex flex-col">
+<body class="bg-hero-glow min-h-screen flex flex-col overflow-x-hidden">
 
-    <!-- Header -->
-    <header class="bg-slate-950/95 border-b border-slate-800 sticky top-0 z-40">
-        <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2.5">
-            <a href="index.html" class="flex items-center gap-2.5">
-                <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 font-black flex items-center justify-center text-sm shadow">VA</span>
-                <div>
-                    <span class="text-sm sm:text-base font-extrabold tracking-tight text-white block leading-tight">Veera <span class="text-amber-400">Travels</span></span>
-                    <span class="text-[11px] font-semibold text-slate-400">Flights • Hotels • Bus Tickets</span>
-                </div>
-            </a>
-            <nav class="flex flex-wrap items-center gap-1.5 text-xs font-bold">
-                <a href="index.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition">Home</a>
-                <a href="projects.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition">🚀 Projects</a>
-                <a href="travel.html" class="px-2.5 py-1.5 rounded-lg bg-amber-400 text-slate-950">✈️ Travels</a>
-                <a href="deals.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition">🎁 Affiliates</a>
-            </nav>
+  <header class="sticky top-0 z-40 px-3 sm:px-6 pt-3">
+    <div class="max-w-6xl mx-auto rounded-2xl glass-card px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#2563EB] to-[#C4F82A] p-[1.5px]">
+          <div class="w-full h-full rounded-[10px] bg-[#090A0F] flex items-center justify-center font-display text-sm text-[#C4F82A]">VA</div>
         </div>
-    </header>
+        <div>
+          <div class="font-display text-base sm:text-lg leading-none text-white tracking-wide">VEERA ADS &amp; PROMOTIONS</div>
+          <div class="text-[10px] font-bold tracking-[0.2em] text-[#C4F82A] uppercase mt-0.5">Chennai</div>
+        </div>
+      </a>
+      <nav class="flex flex-wrap items-center gap-1 text-xs font-bold">
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-slate-200 hover:text-[#C4F82A] hover:bg-white/5 transition">Home</a>
+        <a href="projects.html" class="px-3 py-1.5 rounded-lg text-slate-200 hover:text-[#C4F82A] hover:bg-white/5 transition">Projects</a>
+        <a href="travel.html" class="px-3 py-1.5 rounded-lg bg-[#C4F82A] text-[#090A0F] font-extrabold">Travels</a>
+        <a href="deals.html" class="px-3 py-1.5 rounded-lg text-slate-200 hover:text-[#C4F82A] hover:bg-white/5 transition">Affiliates</a>
+      </nav>
+      <a href="https://wa.me/919884334097?text=Vanakkam%20Veera%20Ads%20%26%20Promotions!%20I%20want%20details%20about%20your%20marketing%20services." target="_blank" rel="noopener"
+         class="lime-badge hover:brightness-110 font-extrabold text-xs px-4 py-2 rounded-xl transition shrink-0 flex items-center gap-1.5">
+        💬 WhatsApp Us
+      </a>
+    </div>
+  </header>
 
-    <main class="max-w-5xl w-full mx-auto px-4 py-6 space-y-8 flex-grow">
+  <main class="max-w-5xl w-full mx-auto px-4 py-6 space-y-8 flex-grow">
 
         <!-- Hero Search Box (3-in-1: Flights | Hotels | Bus) -->
-        <section class="bg-gradient-to-br from-slate-900 via-sky-950 to-emerald-950 text-white rounded-3xl p-5 sm:p-8 shadow-xl space-y-5">
+        <section class="glass-card border-[#2563EB]/40 text-white rounded-3xl p-5 sm:p-8 shadow-xl space-y-5">
             <div class="text-center space-y-1.5">
                 <span class="inline-block bg-sky-500/20 text-sky-200 border border-sky-400/30 text-[11px] font-extrabold px-3 py-1 rounded-full uppercase">India &amp; Worldwide Travel Search</span>
                 <h1 class="text-2xl sm:text-4xl font-black tracking-tight">Book Flights, Hotels &amp; Bus Tickets</h1>
@@ -54,23 +100,23 @@
 
             <!-- Tabs -->
             <div class="flex justify-center gap-2 text-xs sm:text-sm font-extrabold">
-                <button type="button" id="trTabFlights" onclick="switchTrTab('flights')" class="bg-sky-500 text-slate-950 px-4 py-2.5 rounded-xl shadow transition">✈️ Flights</button>
+                <button type="button" id="trTabFlights" onclick="switchTrTab('flights')" class="bg-[#C4F82A] text-[#090A0F] px-4 py-2.5 rounded-xl shadow transition">✈️ Flights</button>
                 <button type="button" id="trTabHotels" onclick="switchTrTab('hotels')" class="bg-white/10 text-white hover:bg-white/20 px-4 py-2.5 rounded-xl transition">🏨 Hotels</button>
                 <button type="button" id="trTabBus" onclick="switchTrTab('bus')" class="bg-white/10 text-white hover:bg-white/20 px-4 py-2.5 rounded-xl transition">🚌 Bus</button>
             </div>
 
             <!-- Flights Form -->
-            <div id="trFormFlights" class="bg-white text-slate-900 rounded-2xl p-4 grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs shadow-lg">
+            <div id="trFormFlights" class="bg-[#111522] text-white rounded-2xl p-4 grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs shadow-lg">
                 <div>
-                    <label class="block font-bold text-slate-500 mb-1">From City</label>
+                    <label class="block font-bold text-slate-400 mb-1">From City</label>
                     <input type="text" id="trFlightFrom" value="Chennai (MAA)" class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div>
-                    <label class="block font-bold text-slate-500 mb-1">To City</label>
+                    <label class="block font-bold text-slate-400 mb-1">To City</label>
                     <input type="text" id="trFlightTo" placeholder="Mumbai, Delhi, Dubai..." value="Mumbai (BOM)" class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div>
-                    <label class="block font-bold text-slate-500 mb-1">Departure Date</label>
+                    <label class="block font-bold text-slate-400 mb-1">Departure Date</label>
                     <input type="date" id="trFlightDate" class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div class="flex items-end">
@@ -79,13 +125,13 @@
             </div>
 
             <!-- Hotels Form -->
-            <div id="trFormHotels" class="hidden bg-white text-slate-900 rounded-2xl p-4 grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs shadow-lg">
+            <div id="trFormHotels" class="hidden bg-[#111522] text-white rounded-2xl p-4 grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs shadow-lg">
                 <div class="sm:col-span-2">
-                    <label class="block font-bold text-slate-500 mb-1">Destination / City</label>
+                    <label class="block font-bold text-slate-400 mb-1">Destination / City</label>
                     <input type="text" id="trHotelCity" value="Ooty, Tamil Nadu" placeholder="Chennai, Ooty, Goa, Mumbai..." class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div>
-                    <label class="block font-bold text-slate-500 mb-1">Check-in Date</label>
+                    <label class="block font-bold text-slate-400 mb-1">Check-in Date</label>
                     <input type="date" id="trHotelDate" class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div class="flex items-end">
@@ -94,17 +140,17 @@
             </div>
 
             <!-- Bus Form -->
-            <div id="trFormBus" class="hidden bg-white text-slate-900 rounded-2xl p-4 grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs shadow-lg">
+            <div id="trFormBus" class="hidden bg-[#111522] text-white rounded-2xl p-4 grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs shadow-lg">
                 <div>
-                    <label class="block font-bold text-slate-500 mb-1">From City</label>
+                    <label class="block font-bold text-slate-400 mb-1">From City</label>
                     <input type="text" id="trBusFrom" value="Chennai" class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div>
-                    <label class="block font-bold text-slate-500 mb-1">To City</label>
+                    <label class="block font-bold text-slate-400 mb-1">To City</label>
                     <input type="text" id="trBusTo" value="Madurai" placeholder="Coimbatore, Trichy, Bengaluru..." class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div>
-                    <label class="block font-bold text-slate-500 mb-1">Journey Date</label>
+                    <label class="block font-bold text-slate-400 mb-1">Journey Date</label>
                     <input type="date" id="trBusDate" class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div class="flex items-end">
@@ -115,44 +161,55 @@
 
         <!-- Popular Quick Booking Partners & Routes -->
         <section id="dealsSection" class="space-y-4">
-            <h2 class="text-xl font-extrabold text-slate-900">Popular Travel Partners &amp; Quick Links</h2>
+            <h2 class="text-xl font-extrabold text-white">Popular Travel Partners &amp; Quick Links</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
-                <a href="https://www.aviasales.com/" target="_blank" rel="nofollow sponsored noopener" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-sky-500 shadow-sm space-y-2 transition">
+                <a href="https://www.aviasales.com/" target="_blank" rel="nofollow sponsored noopener" class="bg-[#111522] rounded-2xl p-5 border border-slate-200 hover:border-sky-500 shadow-sm space-y-2 transition">
                     <span class="inline-block bg-sky-50 text-sky-700 font-bold px-2.5 py-0.5 rounded-full">Flights</span>
-                    <h3 class="text-base font-extrabold text-slate-900">Cheap Domestic &amp; International Flights</h3>
-                    <p class="text-slate-600">Compare IndiGo, Air India, Akasa &amp; global airlines via Travelpayouts.</p>
+                    <h3 class="text-base font-extrabold text-white">Cheap Domestic &amp; International Flights</h3>
+                    <p class="text-slate-300">Compare IndiGo, Air India, Akasa &amp; global airlines via Travelpayouts.</p>
                     <span class="inline-block text-sky-700 font-extrabold">Compare Flights →</span>
                 </a>
-                <a href="https://www.booking.com/" target="_blank" rel="nofollow sponsored noopener" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-emerald-500 shadow-sm space-y-2 transition">
+                <a href="https://www.booking.com/" target="_blank" rel="nofollow sponsored noopener" class="bg-[#111522] rounded-2xl p-5 border border-slate-200 hover:border-emerald-500 shadow-sm space-y-2 transition">
                     <span class="inline-block bg-emerald-50 text-emerald-700 font-bold px-2.5 py-0.5 rounded-full">Hotels</span>
-                    <h3 class="text-base font-extrabold text-slate-900">Top Hotels, Resorts &amp; Homestays</h3>
-                    <p class="text-slate-600">Book verified stays in Chennai, Ooty, Kodaikanal, Goa &amp; Mumbai.</p>
+                    <h3 class="text-base font-extrabold text-white">Top Hotels, Resorts &amp; Homestays</h3>
+                    <p class="text-slate-300">Book verified stays in Chennai, Ooty, Kodaikanal, Goa &amp; Mumbai.</p>
                     <span class="inline-block text-emerald-700 font-extrabold">Browse Hotels →</span>
                 </a>
-                <a id="trBusPartnerLink" href="https://www.redbus.in/" target="_blank" rel="nofollow sponsored noopener" class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-rose-500 shadow-sm space-y-2 transition">
+                <a id="trBusPartnerLink" href="https://www.redbus.in/" target="_blank" rel="nofollow sponsored noopener" class="bg-[#111522] rounded-2xl p-5 border border-slate-200 hover:border-rose-500 shadow-sm space-y-2 transition">
                     <span class="inline-block bg-rose-50 text-rose-700 font-bold px-2.5 py-0.5 rounded-full">Bus Tickets</span>
-                    <h3 class="text-base font-extrabold text-slate-900">AC Sleeper &amp; Seater Bus Booking</h3>
-                    <p class="text-slate-600">Fast booking across Tamil Nadu, Karnataka, Kerala &amp; Maharashtra.</p>
+                    <h3 class="text-base font-extrabold text-white">AC Sleeper &amp; Seater Bus Booking</h3>
+                    <p class="text-slate-300">Fast booking across Tamil Nadu, Karnataka, Kerala &amp; Maharashtra.</p>
                     <span class="inline-block text-rose-700 font-extrabold">Book Bus Seats →</span>
                 </a>
             </div>
         </section>
 
         <!-- Affiliate Disclosure -->
-        <section id="travelDisclosure" class="bg-white rounded-2xl p-5 border border-slate-200 text-xs text-slate-600 space-y-1.5">
-            <h2 class="font-extrabold text-slate-900 text-sm">Affiliate &amp; Partner Disclosure</h2>
+        <section id="travelDisclosure" class="bg-[#111522] rounded-2xl p-5 border border-slate-200 text-xs text-slate-300 space-y-1.5">
+            <h2 class="font-extrabold text-white text-sm">Affiliate &amp; Partner Disclosure</h2>
             <p>FixrService Travel Hub helps travelers compare flights, hotels, and bus tickets across trusted third-party booking platforms. As a Travelpayouts and affiliate partner, FixrService may earn a small commission from qualifying bookings at zero extra cost to you.</p>
         </section>
     </main>
 
-    <footer class="border-t border-slate-200 bg-white mt-8">
-        <div class="max-w-5xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-            <span>© 2026 FixrService Travel • <a href="mailto:support@fixrservice.in" class="underline">support@fixrservice.in</a></span>
-            <a href="index.html" class="font-bold text-sky-700 hover:underline">Back to FixrService.in →</a>
-        </div>
-    </footer>
+  <footer class="border-t border-white/10 bg-[#07080C] py-8 mt-12">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div>
+        <span class="font-display text-sm text-white tracking-wide">VEERA ADS &amp; PROMOTIONS</span>
+        <span class="mx-2 text-slate-600">•</span>
+        Chennai, Tamil Nadu, India
+      </div>
+      <div class="flex flex-wrap justify-center gap-5 font-semibold">
+        <a href="index.html" class="hover:text-[#C4F82A] transition">Home</a>
+        <a href="projects.html" class="hover:text-[#C4F82A] transition">Projects</a>
+        <a href="travel.html" class="hover:text-[#C4F82A] transition">Travels</a>
+        <a href="deals.html" class="hover:text-[#C4F82A] transition">Affiliates</a>
+      </div>
+      <div class="text-slate-500">© 2026 Veera Ads &amp; Promotions</div>
+    </div>
+  </footer>
 
-    <script>
+  <script>
+
     (function () {
         const today = new Date().toISOString().slice(0, 10);
         ["trFlightDate", "trHotelDate", "trBusDate"].forEach(id => {
@@ -168,7 +225,7 @@
                 const b = document.getElementById(btns[k]);
                 if (b) {
                     b.className = (k === tab)
-                        ? "bg-sky-500 text-slate-950 px-4 py-2.5 rounded-xl shadow transition"
+                        ? "bg-[#C4F82A] text-[#090A0F] px-4 py-2.5 rounded-xl shadow transition"
                         : "bg-white/10 text-white hover:bg-white/20 px-4 py-2.5 rounded-xl transition";
                 }
             });
@@ -191,6 +248,7 @@
             window.open(`https://www.redbus.in/bus-tickets/${from.toLowerCase()}-to-${to.toLowerCase()}`, "_blank", "noopener");
         };
     })();
-    </script>
+    
+  </script>
 </body>
 </html>
