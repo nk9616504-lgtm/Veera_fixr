@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Projects — Veera Ads &amp; Promotions | AI Tools, Apps &amp; Ongoing Work</title>
+  <meta name="description" content="Explore AI creator tools, WhatsApp business automation apps, Android apps, and ongoing client projects by Veera Ads &amp; Promotions, Chennai." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-slate-950/90 backdrop-blur border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2.5">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 font-black flex items-center justify-center shadow">VA</div>
+        <div>
+          <div class="font-extrabold text-sm sm:text-base text-white leading-tight">Veera <span class="text-amber-400">Projects</span></div>
+          <div class="text-[11px] text-slate-400 font-semibold">AI Tools • Apps • Ongoing Work</div>
+        </div>
+      </a>
+      <div class="flex flex-wrap items-center gap-2">
+        <nav class="flex flex-wrap items-center gap-1.5 text-xs font-bold">
+          <a href="index.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition">Home</a>
+          <a href="projects.html" class="px-2.5 py-1.5 rounded-lg bg-amber-400 text-slate-950">🚀 Projects</a>
+          <a href="travel.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition">✈️ Travels</a>
+          <a href="deals.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition">🎁 Affiliates</a>
+        </nav>
+        <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20saw%20your%20projects%20page%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener"
+           class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs px-3 py-1.5 rounded-lg transition shrink-0">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl w-full mx-auto px-4 py-10 space-y-8 flex-grow">
+
+    <!-- Hero -->
+    <section class="text-center space-y-3">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold">
+        🚀 Built by Veera Ads &amp; Promotions
+      </span>
+      <h1 class="text-2xl sm:text-4xl font-black text-white tracking-tight">
+        Our <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-orange-400">Apps, AI Tools &amp; Live Projects</span>
+      </h1>
+      <p class="max-w-2xl mx-auto text-xs sm:text-sm text-slate-300 leading-relaxed">
+        From creator AI tools and WhatsApp automation bots to Android apps and ongoing business websites — explore what we build for brands and local businesses.
+      </p>
+
+      <!-- Filter Pills -->
+      <div class="pt-2 flex flex-wrap justify-center gap-2 text-xs font-bold">
+        <button type="button" onclick="filterProj('all', this)" class="proj-tab px-3.5 py-2 rounded-xl bg-amber-400 text-slate-950 transition">All (11)</button>
+        <button type="button" onclick="filterProj('ai', this)" class="proj-tab px-3.5 py-2 rounded-xl bg-slate-900 text-slate-200 border border-slate-700 hover:border-amber-400/50 transition">🎬 AI &amp; Creator</button>
+        <button type="button" onclick="filterProj('business', this)" class="proj-tab px-3.5 py-2 rounded-xl bg-slate-900 text-slate-200 border border-slate-700 hover:border-amber-400/50 transition">💼 Business Tools</button>
+        <button type="button" onclick="filterProj('apps', this)" class="proj-tab px-3.5 py-2 rounded-xl bg-slate-900 text-slate-200 border border-slate-700 hover:border-amber-400/50 transition">📱 Android Apps</button>
+        <button type="button" onclick="filterProj('ongoing', this)" class="proj-tab px-3.5 py-2 rounded-xl bg-slate-900 text-slate-200 border border-slate-700 hover:border-amber-400/50 transition">🛠️ Ongoing Clients</button>
+      </div>
+    </section>
+
+    <!-- Grid -->
+    <section id="projGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+      <!-- AI & Creator Studio -->
+      <article data-cat="ai" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 uppercase">AI &amp; Creator</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">Live</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">YugaMugesh AI Audio Studio</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">AI voice-over, text-to-speech, and audio production workspace designed for creators, reels, and business ads.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://audio.fixrservice.in/" target="_blank" rel="noopener" class="flex-1 text-center bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-xs py-2 rounded-xl transition">Try Live ↗</a>
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20details%20about%20YugaMugesh%20AI%20Audio%20Studio." target="_blank" rel="noopener" class="flex-1 text-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-emerald-300 font-bold text-xs py-2 rounded-xl transition">WhatsApp</a>
+        </div>
+      </article>
+
+      <article data-cat="ai" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 uppercase">AI &amp; Creator</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">Ready</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">YugaCut Studio</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Fast video editor and 4-in-1 Shorts / Reels maker toolkit built for social media creators and small businesses.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20details%20and%20demo%20for%20YugaCut%20Studio." target="_blank" rel="noopener" class="w-full text-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs py-2 rounded-xl transition">Get Demo on WhatsApp</a>
+        </div>
+      </article>
+
+      <article data-cat="ai" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 uppercase">AI &amp; Creator</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">Ready</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">Yuga Prompt Generator</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Curated prompt builder for AI images, poster designs, product ads, and viral reel scripts in seconds.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20access%20to%20Yuga%20Prompt%20Generator." target="_blank" rel="noopener" class="w-full text-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs py-2 rounded-xl transition">Get Demo on WhatsApp</a>
+        </div>
+      </article>
+
+      <!-- Business & WhatsApp Automation -->
+      <article data-cat="business" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 uppercase">Business Tool</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">v2.3 Live</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">FixrBot Studio</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">24/7 WhatsApp AI Bot + Live Google Score Audit, AI Review Replies, SEO Keywords, and Poster Creator Android App.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20FixrBot%20Studio%20WhatsApp%20AI%20Bot%20for%20my%20business." target="_blank" rel="noopener" class="w-full text-center bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-2 rounded-xl transition">Book Demo on WhatsApp</a>
+        </div>
+      </article>
+
+      <article data-cat="business" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 uppercase">Business Tool</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">Ready</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">FixrChat</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Lightweight, fast native messaging Android app designed for smooth real-time team and customer communication.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20details%20about%20FixrChat%20app." target="_blank" rel="noopener" class="w-full text-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs py-2 rounded-xl transition">Get Demo on WhatsApp</a>
+        </div>
+      </article>
+
+      <article data-cat="business" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 uppercase">Business Tool</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">Ready</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">Smart NFC &amp; QR Review Cards</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Custom-branded tap &amp; scan cards helping local shops collect more genuine 5-star Google reviews effortlessly.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20to%20order%20Smart%20NFC%20%26%20QR%20Google%20Review%20Cards." target="_blank" rel="noopener" class="w-full text-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs py-2 rounded-xl transition">Order on WhatsApp</a>
+        </div>
+      </article>
+
+      <!-- Android Apps -->
+      <article data-cat="apps" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-purple-500/15 text-purple-300 uppercase">Android App</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">v3</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">Yuga's Diary</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Clean personal diary and private encrypted vault Android app with daily notes and secure backup support.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20details%20about%20Yuga%27s%20Diary%20app." target="_blank" rel="noopener" class="w-full text-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-bold text-xs py-2 rounded-xl transition">Enquire on WhatsApp</a>
+        </div>
+      </article>
+
+      <article data-cat="apps" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-purple-500/15 text-purple-300 uppercase">Android App</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">v3</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">YugaCashback</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Smart cashback, coupon, and affiliate deals platform with admin panel built for daily online shoppers.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20details%20about%20YugaCashback%20app." target="_blank" rel="noopener" class="w-full text-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-bold text-xs py-2 rounded-xl transition">Enquire on WhatsApp</a>
+        </div>
+      </article>
+
+      <article data-cat="apps" class="proj-card bg-slate-900 border border-slate-800 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-500/40 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-purple-500/15 text-purple-300 uppercase">Android App</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">v1</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">YugaTrade</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Clean market companion and trade tracking app crafted for fast mobile usability on Android and Web.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20details%20about%20YugaTrade%20app." target="_blank" rel="noopener" class="w-full text-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-bold text-xs py-2 rounded-xl transition">Enquire on WhatsApp</a>
+        </div>
+      </article>
+
+      <!-- Ongoing Client Projects -->
+      <article data-cat="ongoing" class="proj-card bg-slate-900 border border-amber-500/30 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-400/60 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-orange-500/15 text-orange-300 uppercase">Client Website</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-400/20 text-amber-300">🛠️ Ongoing</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">Eswari Interiors</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Custom interior design showcase website with modern gallery layout, service highlights, and direct WhatsApp enquiry flow.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20a%20business%20website%20like%20Eswari%20Interiors." target="_blank" rel="noopener" class="w-full text-center bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-2 rounded-xl transition">Build Similar Website</a>
+        </div>
+      </article>
+
+      <article data-cat="ongoing" class="proj-card bg-slate-900 border border-amber-500/30 rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-amber-400/60 transition">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-orange-500/15 text-orange-300 uppercase">Client Website</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-400/20 text-amber-300">🛠️ Ongoing</span>
+          </div>
+          <h3 class="text-base font-extrabold text-white">Best Constructions</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">Construction and builders business website showcasing residential/commercial services, estimates, and instant lead booking.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://wa.me/919884334097?text=Hi%20Veera%20Ads!%20I%20want%20a%20business%20website%20like%20Best%20Constructions." target="_blank" rel="noopener" class="w-full text-center bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-2 rounded-xl transition">Build Similar Website</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="bg-gradient-to-r from-amber-500/15 via-slate-900 to-emerald-500/15 border border-slate-800 rounded-3xl p-6 text-center space-y-3">
+      <h2 class="text-lg sm:text-2xl font-black text-white">Need a Website, App, or WhatsApp AI Bot?</h2>
+      <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto">Let's build something practical and affordable for your business in Chennai or anywhere in Tamil Nadu.</p>
+      <a href="https://wa.me/919884334097?text=Vanakkam%20Veera%20Ads!%20I%20want%20a%20custom%20website%2C%20app%2C%20or%20WhatsApp%20bot%20for%20my%20business." target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-sm px-6 py-3 rounded-2xl shadow-lg transition">
+        💬 Chat on WhatsApp
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
+    <div>© 2026 Veera Ads &amp; Promotions • Chennai, Tamil Nadu</div>
+    <div class="mt-2 flex flex-wrap justify-center gap-4 text-xs text-slate-400">
+      <a href="index.html" class="hover:text-amber-400">Home</a>
+      <a href="projects.html" class="hover:text-amber-400">Projects</a>
+      <a href="travel.html" class="hover:text-amber-400">Travels</a>
+      <a href="deals.html" class="hover:text-amber-400">Affiliates</a>
+    </div>
+  </footer>
+
+  <script>
+    function filterProj(cat, btn) {
+      document.querySelectorAll('.proj-tab').forEach(b => {
+        b.className = 'proj-tab px-3.5 py-2 rounded-xl bg-slate-900 text-slate-200 border border-slate-700 hover:border-amber-400/50 transition';
+      });
+      btn.className = 'proj-tab px-3.5 py-2 rounded-xl bg-amber-400 text-slate-950 transition';
+      document.querySelectorAll('.proj-card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+      });
+    }
+  </script>
+
+</body>
+</html>
