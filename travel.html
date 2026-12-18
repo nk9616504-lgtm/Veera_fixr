@@ -64,6 +64,34 @@
       border-color: #C4F82A !important;
       outline: none !important;
     }
+    /* 2026 Glowing Button & Tap Light Ripple */
+    button, a.lime-badge, nav a, .proj-tab, [onclick] {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.14s ease, box-shadow 0.25s ease, filter 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button:hover, a.lime-badge:hover, nav a:hover {
+      box-shadow: 0 0 18px rgba(196, 248, 42, 0.35), 0 0 6px rgba(37, 99, 235, 0.25);
+    }
+    button:active, a.lime-badge:active, nav a:active {
+      transform: scale(0.96);
+      box-shadow: 0 0 28px rgba(196, 248, 42, 0.72), 0 0 12px rgba(255, 255, 255, 0.45) !important;
+    }
+    .btn-glow-ripple {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      transform: scale(0);
+      background: radial-gradient(circle, rgba(255,255,255,0.85) 0%, rgba(196,248,42,0.55) 45%, rgba(37,99,235,0) 75%);
+      animation: glowRipple 0.6s ease-out forwards;
+    }
+    @keyframes glowRipple {
+      to {
+        transform: scale(3.2);
+        opacity: 0;
+      }
+    }
   </style>
   <!-- Travelpayouts Drive Affiliate Script -->
     <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
@@ -134,7 +162,16 @@
                     <input type="date" id="trFlightDate" class="w-full rounded-xl border border-slate-300 px-3 py-2 font-bold" />
                 </div>
                 <div class="flex items-end">
-                    <button type="button" onclick="searchFlightsNow()" class="w-full bg-sky-600 hover:bg-sky-500 text-white font-black py-2.5 rounded-xl shadow transition">🔍 Search Flights →</button>
+                    <button type="button" onclick="searchFlightsNow('google')" class="w-full bg-[#C4F82A] hover:brightness-110 text-[#090A0F] font-extrabold py-2.5 rounded-xl shadow transition">🔍 Search Cheap Flights (₹ INR) →</button>
+                    <div class="pt-2">
+                        <div class="text-[11px] font-bold text-slate-400 mb-2">Compare prices in ₹ INR across India sites:</div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-bold">
+                            <button type="button" onclick="searchFlightsNow('google')" class="py-2 px-2 rounded-lg bg-[#2563EB]/25 hover:bg-[#2563EB]/40 border border-[#2563EB]/40 text-blue-200 transition">Google Flights ₹</button>
+                            <button type="button" onclick="searchFlightsNow('skyscanner')" class="py-2 px-2 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-white transition">Skyscanner IN ₹</button>
+                            <button type="button" onclick="searchFlightsNow('ixigo')" class="py-2 px-2 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-orange-300 transition">ixigo Flights ₹</button>
+                            <button type="button" onclick="searchFlightsNow('aviasales')" class="py-2 px-2 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-[#C4F82A] transition">Aviasales IN ₹</button>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -177,7 +214,7 @@
         <section id="dealsSection" class="space-y-4">
             <h2 class="text-xl font-extrabold text-white">Popular Travel Partners &amp; Quick Links</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
-                <a href="https://www.aviasales.com/" target="_blank" rel="nofollow sponsored noopener" class="bg-[#111522] rounded-2xl p-5 border border-slate-200 hover:border-sky-500 shadow-sm space-y-2 transition">
+                <a href="https://www.aviasales.in/?currency=INR" target="_blank" rel="nofollow sponsored noopener" class="bg-[#111522] rounded-2xl p-5 border border-slate-200 hover:border-sky-500 shadow-sm space-y-2 transition">
                     <span class="inline-block bg-sky-50 text-sky-700 font-bold px-2.5 py-0.5 rounded-full">Flights</span>
                     <h3 class="text-base font-extrabold text-white">Cheap Domestic &amp; International Flights</h3>
                     <p class="text-slate-300">Compare IndiGo, Air India, Akasa &amp; global airlines via Travelpayouts.</p>
@@ -245,15 +282,27 @@
             });
         };
 
-        window.searchFlightsNow = function () {
-            const from = encodeURIComponent(document.getElementById("trFlightFrom")?.value || "Chennai");
-            const to = encodeURIComponent(document.getElementById("trFlightTo")?.value || "Mumbai");
-            window.open(`https://www.aviasales.com/?from=${from}&to=${to}`, "_blank", "noopener");
+        window.searchFlightsNow = function (provider) {
+            const fromRaw = (document.getElementById("trFlightFrom")?.value || "Chennai").trim();
+            const toRaw = (document.getElementById("trFlightTo")?.value || "Mumbai").trim();
+            const dateRaw = (document.getElementById("trFlightDate")?.value || "").trim();
+            const from = encodeURIComponent(fromRaw);
+            const to = encodeURIComponent(toRaw);
+            const dPart = dateRaw ? `+on+${encodeURIComponent(dateRaw)}` : "";
+            let url = `https://www.google.com/travel/flights?curr=INR&hl=en-IN&q=Flights+from+${from}+to+${to}${dPart}`;
+            if (provider === "skyscanner") {
+                url = `https://www.skyscanner.co.in/transport/flights/?currency=INR&locale=en-IN&market=IN`;
+            } else if (provider === "ixigo") {
+                url = `https://www.ixigo.com/flights`;
+            } else if (provider === "aviasales") {
+                url = `https://www.aviasales.in/?currency=INR&origin=${from}&destination=${to}`;
+            }
+            window.open(url, "_blank", "noopener");
         };
 
         window.searchHotelsNow = function () {
             const city = encodeURIComponent(document.getElementById("trHotelCity")?.value || "Ooty");
-            window.open(`https://www.booking.com/searchresults.html?ss=${city}`, "_blank", "noopener");
+            window.open(`https://www.booking.com/searchresults.en-gb.html?ss=${city}&selected_currency=INR`, "_blank", "noopener");
         };
 
         window.searchBusNow = function () {
@@ -263,6 +312,23 @@
         };
     })();
     
+  </script>
+  <script>
+    (function () {
+      document.addEventListener('pointerdown', function (e) {
+        const el = e.target.closest('button, a.lime-badge, nav a, .proj-tab, a[class*="rounded-xl"], a[class*="rounded-2xl"], a[class*="rounded-lg"]');
+        if (!el) return;
+        const rect = el.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        const ripple = document.createElement('span');
+        ripple.className = 'btn-glow-ripple';
+        ripple.style.width = ripple.style.height = size + 'px';
+        ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+        ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+        el.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 620);
+      }, { passive: true });
+    })();
   </script>
 </body>
 </html>
